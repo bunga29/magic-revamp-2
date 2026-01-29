@@ -1,0 +1,10 @@
+
+# Database Connection
+# Copy this content to .env.local
+DB_HOST=localhost
+DB_USER=root
+DB_PASSWORD=
+DB_NAME=magic_revamp
+
+# Next.js
+NEXT_TELEMETRY_DISABLED=1
